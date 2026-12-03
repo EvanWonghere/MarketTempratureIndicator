@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T05:11:59.845959",
+  "updatedAt": "2026-12-03T09:36:19.683156",
   "indexName": "万得全A",
   "summary": {
-    "temperature": 17.99,
-    "pe": 32.43,
-    "pePercentile": 33.33,
-    "pb": 2.29,
+    "temperature": 20.35,
+    "pe": 32.78,
+    "pePercentile": 38.89,
+    "pb": 2.31,
     "pbPercentile": 18.06,
-    "bondYield10Y": 1.5626,
-    "erp": 1.521,
-    "erpPercentile": 100.0,
-    "tVal": 25.69,
-    "tErp": 0.0
+    "bondYield10Y": 1.5509,
+    "erp": 1.4997,
+    "erpPercentile": 98.61,
+    "tVal": 28.47,
+    "tErp": 1.39
   },
   "history": [
     {
@@ -56,7 +56,7 @@
     },
     {
       "date": "2022-11-30",
-      "temperature": 39.93,
+      "temperature": 39.44,
       "pe": 32.55,
       "pb": 2.53,
       "erp": 0.1872,
@@ -128,7 +128,7 @@
     },
     {
       "date": "2024-07-31",
-      "temperature": 4.31,
+      "temperature": 3.89,
       "pe": 27.38,
       "pb": 1.93,
       "erp": 1.5029,
@@ -144,7 +144,7 @@
     },
     {
       "date": "2024-12-31",
-      "temperature": 21.35,
+      "temperature": 20.87,
       "pe": 32.56,
       "pb": 2.32,
       "erp": 1.3961,
@@ -232,7 +232,7 @@
     },
     {
       "date": "2026-10-30",
-      "temperature": 22.15,
+      "temperature": 21.67,
       "pe": 32.61,
       "pb": 2.33,
       "erp": 1.4165,
@@ -240,19 +240,19 @@
     },
     {
       "date": "2026-11-30",
-      "temperature": 21.49,
+      "temperature": 21.01,
       "pe": 32.67,
       "pb": 2.32,
       "erp": 1.4769,
       "bondYield10Y": 1.584
     },
     {
-      "date": "2026-12-01",
-      "temperature": 17.99,
-      "pe": 32.43,
-      "pb": 2.29,
-      "erp": 1.521,
-      "bondYield10Y": 1.5626
+      "date": "2026-12-02",
+      "temperature": 20.35,
+      "pe": 32.78,
+      "pb": 2.31,
+      "erp": 1.4997,
+      "bondYield10Y": 1.5509
     }
   ]
 }
