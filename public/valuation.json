@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T09:36:19.683156",
+  "updatedAt": "2026-12-04T16:33:09.988976",
   "indexName": "万得全A",
   "summary": {
-    "temperature": 20.35,
-    "pe": 32.78,
-    "pePercentile": 38.89,
-    "pb": 2.31,
-    "pbPercentile": 18.06,
-    "bondYield10Y": 1.5509,
-    "erp": 1.4997,
-    "erpPercentile": 98.61,
-    "tVal": 28.47,
-    "tErp": 1.39
+    "temperature": 14.34,
+    "pe": 31.77,
+    "pePercentile": 25.0,
+    "pb": 2.24,
+    "pbPercentile": 15.97,
+    "bondYield10Y": 1.558,
+    "erp": 1.5896,
+    "erpPercentile": 100.0,
+    "tVal": 20.49,
+    "tErp": 0.0
   },
   "history": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "date": "2022-08-31",
-      "temperature": 35.59,
+      "temperature": 36.08,
       "pe": 32.19,
       "pb": 2.58,
       "erp": 0.4841,
@@ -56,7 +56,7 @@
     },
     {
       "date": "2022-11-30",
-      "temperature": 39.44,
+      "temperature": 39.93,
       "pe": 32.55,
       "pb": 2.53,
       "erp": 0.1872,
@@ -128,7 +128,7 @@
     },
     {
       "date": "2024-07-31",
-      "temperature": 3.89,
+      "temperature": 4.31,
       "pe": 27.38,
       "pb": 1.93,
       "erp": 1.5029,
@@ -136,7 +136,7 @@
     },
     {
       "date": "2024-10-31",
-      "temperature": 25.17,
+      "temperature": 25.66,
       "pe": 32.39,
       "pb": 2.36,
       "erp": 0.9398,
@@ -144,7 +144,7 @@
     },
     {
       "date": "2024-12-31",
-      "temperature": 20.87,
+      "temperature": 21.35,
       "pe": 32.56,
       "pb": 2.32,
       "erp": 1.3961,
@@ -232,7 +232,7 @@
     },
     {
       "date": "2026-10-30",
-      "temperature": 21.67,
+      "temperature": 22.15,
       "pe": 32.61,
       "pb": 2.33,
       "erp": 1.4165,
@@ -240,19 +240,19 @@
     },
     {
       "date": "2026-11-30",
-      "temperature": 21.01,
+      "temperature": 21.49,
       "pe": 32.67,
       "pb": 2.32,
       "erp": 1.4769,
       "bondYield10Y": 1.584
     },
     {
-      "date": "2026-12-02",
-      "temperature": 20.35,
-      "pe": 32.78,
-      "pb": 2.31,
-      "erp": 1.4997,
-      "bondYield10Y": 1.5509
+      "date": "2026-12-04",
+      "temperature": 14.34,
+      "pe": 31.77,
+      "pb": 2.24,
+      "erp": 1.5896,
+      "bondYield10Y": 1.558
     }
   ]
 }
