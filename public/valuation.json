@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-04T16:33:09.988976",
+  "updatedAt": "2026-12-07T21:11:04.642302",
   "indexName": "万得全A",
   "summary": {
-    "temperature": 14.34,
-    "pe": 31.77,
+    "temperature": 13.12,
+    "pe": 31.22,
     "pePercentile": 25.0,
-    "pb": 2.24,
-    "pbPercentile": 15.97,
-    "bondYield10Y": 1.558,
-    "erp": 1.5896,
+    "pb": 2.2,
+    "pbPercentile": 12.5,
+    "bondYield10Y": 1.5484,
+    "erp": 1.6547,
     "erpPercentile": 100.0,
-    "tVal": 20.49,
+    "tVal": 18.75,
     "tErp": 0.0
   },
   "history": [
@@ -247,12 +247,12 @@
       "bondYield10Y": 1.584
     },
     {
-      "date": "2026-12-04",
-      "temperature": 14.34,
-      "pe": 31.77,
-      "pb": 2.24,
-      "erp": 1.5896,
-      "bondYield10Y": 1.558
+      "date": "2026-12-07",
+      "temperature": 13.12,
+      "pe": 31.22,
+      "pb": 2.2,
+      "erp": 1.6547,
+      "bondYield10Y": 1.5484
     }
   ]
 }
