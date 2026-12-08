@@ -1,22 +1,30 @@
 {
-  "updatedAt": "2026-12-07T21:11:04.642302",
+  "updatedAt": "2026-12-08T19:54:51.175918",
   "indexName": "万得全A",
   "summary": {
-    "temperature": 13.12,
-    "pe": 31.22,
-    "pePercentile": 25.0,
-    "pb": 2.2,
-    "pbPercentile": 12.5,
-    "bondYield10Y": 1.5484,
-    "erp": 1.6547,
-    "erpPercentile": 100.0,
-    "tVal": 18.75,
-    "tErp": 0.0
+    "temperature": 20.39,
+    "pe": 32.67,
+    "pePercentile": 38.03,
+    "pb": 2.32,
+    "pbPercentile": 19.01,
+    "bondYield10Y": 1.584,
+    "erp": 1.4769,
+    "erpPercentile": 98.59,
+    "tVal": 28.52,
+    "tErp": 1.41
   },
   "history": [
     {
+      "date": "2022-02-28",
+      "temperature": 51.8,
+      "pe": 33.45,
+      "pb": 2.83,
+      "erp": 0.2145,
+      "bondYield10Y": 2.775
+    },
+    {
       "date": "2022-03-31",
-      "temperature": 37.57,
+      "temperature": 37.18,
       "pe": 31.0,
       "pb": 2.66,
       "erp": 0.438,
@@ -24,7 +32,7 @@
     },
     {
       "date": "2022-05-31",
-      "temperature": 25.76,
+      "temperature": 25.21,
       "pe": 30.51,
       "pb": 2.42,
       "erp": 0.535,
@@ -32,7 +40,7 @@
     },
     {
       "date": "2022-06-30",
-      "temperature": 46.56,
+      "temperature": 45.81,
       "pe": 33.03,
       "pb": 2.63,
       "erp": 0.2071,
@@ -40,7 +48,7 @@
     },
     {
       "date": "2022-08-31",
-      "temperature": 36.08,
+      "temperature": 35.18,
       "pe": 32.19,
       "pb": 2.58,
       "erp": 0.4841,
@@ -48,7 +56,7 @@
     },
     {
       "date": "2022-10-31",
-      "temperature": 25.35,
+      "temperature": 24.79,
       "pe": 30.87,
       "pb": 2.38,
       "erp": 0.5961,
@@ -56,7 +64,7 @@
     },
     {
       "date": "2022-11-30",
-      "temperature": 39.93,
+      "temperature": 39.08,
       "pe": 32.55,
       "pb": 2.53,
       "erp": 0.1872,
@@ -64,7 +72,7 @@
     },
     {
       "date": "2023-01-31",
-      "temperature": 49.69,
+      "temperature": 48.98,
       "pe": 33.68,
       "pb": 2.61,
       "erp": 0.0714,
@@ -72,7 +80,7 @@
     },
     {
       "date": "2023-02-28",
-      "temperature": 58.61,
+      "temperature": 58.03,
       "pe": 35.48,
       "pb": 2.7,
       "erp": -0.0832,
@@ -80,7 +88,7 @@
     },
     {
       "date": "2023-05-31",
-      "temperature": 45.63,
+      "temperature": 44.86,
       "pe": 33.94,
       "pb": 2.55,
       "erp": 0.2614,
@@ -88,7 +96,7 @@
     },
     {
       "date": "2023-07-31",
-      "temperature": 49.2,
+      "temperature": 48.49,
       "pe": 34.32,
       "pb": 2.63,
       "erp": 0.2541,
@@ -96,7 +104,7 @@
     },
     {
       "date": "2023-10-31",
-      "temperature": 35.56,
+      "temperature": 34.65,
       "pe": 32.81,
       "pb": 2.4,
       "erp": 0.3541,
@@ -104,7 +112,7 @@
     },
     {
       "date": "2023-11-30",
-      "temperature": 43.26,
+      "temperature": 42.46,
       "pe": 33.93,
       "pb": 2.53,
       "erp": 0.2792,
@@ -112,7 +120,7 @@
     },
     {
       "date": "2024-01-31",
-      "temperature": 6.46,
+      "temperature": 6.13,
       "pe": 26.88,
       "pb": 1.96,
       "erp": 1.2872,
@@ -120,7 +128,7 @@
     },
     {
       "date": "2024-02-29",
-      "temperature": 9.31,
+      "temperature": 9.01,
       "pe": 28.62,
       "pb": 2.05,
       "erp": 1.1566,
@@ -128,7 +136,7 @@
     },
     {
       "date": "2024-07-31",
-      "temperature": 4.31,
+      "temperature": 3.94,
       "pe": 27.38,
       "pb": 1.93,
       "erp": 1.5029,
@@ -136,7 +144,7 @@
     },
     {
       "date": "2024-10-31",
-      "temperature": 25.66,
+      "temperature": 24.61,
       "pe": 32.39,
       "pb": 2.36,
       "erp": 0.9398,
@@ -144,7 +152,7 @@
     },
     {
       "date": "2024-12-31",
-      "temperature": 21.35,
+      "temperature": 20.25,
       "pe": 32.56,
       "pb": 2.32,
       "erp": 1.3961,
@@ -152,7 +160,7 @@
     },
     {
       "date": "2025-03-31",
-      "temperature": 33.54,
+      "temperature": 32.61,
       "pe": 34.63,
       "pb": 2.46,
       "erp": 1.0748,
@@ -160,7 +168,7 @@
     },
     {
       "date": "2025-06-30",
-      "temperature": 45.87,
+      "temperature": 45.11,
       "pe": 37.05,
       "pb": 2.71,
       "erp": 1.0522,
@@ -168,7 +176,7 @@
     },
     {
       "date": "2025-07-31",
-      "temperature": 53.78,
+      "temperature": 53.13,
       "pe": 38.45,
       "pb": 2.83,
       "erp": 0.8964,
@@ -176,7 +184,7 @@
     },
     {
       "date": "2026-03-31",
-      "temperature": 61.63,
+      "temperature": 61.09,
       "pe": 41.0,
       "pb": 2.95,
       "erp": 0.6219,
@@ -184,7 +192,7 @@
     },
     {
       "date": "2026-04-30",
-      "temperature": 67.5,
+      "temperature": 67.04,
       "pe": 43.86,
       "pb": 3.1,
       "erp": 0.5327,
@@ -192,7 +200,7 @@
     },
     {
       "date": "2026-05-29",
-      "temperature": 62.26,
+      "temperature": 61.73,
       "pe": 42.07,
       "pb": 2.95,
       "erp": 0.668,
@@ -200,7 +208,7 @@
     },
     {
       "date": "2026-06-30",
-      "temperature": 50.97,
+      "temperature": 50.28,
       "pe": 39.19,
       "pb": 2.64,
       "erp": 0.8187,
@@ -208,7 +216,7 @@
     },
     {
       "date": "2026-07-31",
-      "temperature": 39.17,
+      "temperature": 38.31,
       "pe": 36.88,
       "pb": 2.53,
       "erp": 0.9974,
@@ -216,7 +224,7 @@
     },
     {
       "date": "2026-08-31",
-      "temperature": 49.31,
+      "temperature": 48.59,
       "pe": 37.89,
       "pb": 2.71,
       "erp": 0.9509,
@@ -224,7 +232,7 @@
     },
     {
       "date": "2026-09-30",
-      "temperature": 45.56,
+      "temperature": 44.79,
       "pe": 37.19,
       "pb": 2.69,
       "erp": 1.0067,
@@ -232,7 +240,7 @@
     },
     {
       "date": "2026-10-30",
-      "temperature": 22.15,
+      "temperature": 21.06,
       "pe": 32.61,
       "pb": 2.33,
       "erp": 1.4165,
@@ -240,19 +248,11 @@
     },
     {
       "date": "2026-11-30",
-      "temperature": 21.49,
+      "temperature": 20.39,
       "pe": 32.67,
       "pb": 2.32,
       "erp": 1.4769,
       "bondYield10Y": 1.584
-    },
-    {
-      "date": "2026-12-07",
-      "temperature": 13.12,
-      "pe": 31.22,
-      "pb": 2.2,
-      "erp": 1.6547,
-      "bondYield10Y": 1.5484
     }
   ]
 }
